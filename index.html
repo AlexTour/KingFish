@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>&lt;model-viewer&gt; template</title>
+    <meta charset="utf-8">
+    <meta name="description" content="&lt;model-viewer&gt; template">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link type="text/css" href="./styles.css" rel="stylesheet"/>
+  </head>
+  <body>
+    <!-- <model-viewer> HTML element -->
+    <model-viewer src="kingfishAll1-v2.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1" camera-orbit="0.3641deg 51.94deg 28.09m" field-of-view="30deg">
+      <button class="Hotspot" slot="hotspot-1" data-position="6.148622214696474m 1.9854496607953318m 3.126184648674169m" data-normal="0m 1m 0m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Semedaki (Doily)</div>
+      </button><button class="Hotspot" slot="hotspot-2" data-position="3.086516604243438m 1.2335594029216135m -1.4113394199025482m" data-normal="0m 1m 0m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Tavli (Backgammon)</div>
+      </button><button class="Hotspot" slot="hotspot-3" data-position="-2.8932003210612205m 1.877970893877021m -1.9259836007295408m" data-normal="0.06539373645770022m 0.9973164145889425m -0.032918511867297245m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">White chair</div>
+      </button><button class="Hotspot" slot="hotspot-4" data-position="0.12029802041149118m 1.6605256364559444m 3.8863733709844808m" data-normal="0.09093563132903826m 0.7587250351138369m 0.6450325821586814m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Paliatzis (Junkcar)</div>
+      </button><button class="Hotspot" slot="hotspot-5" data-position="-4.797038219536828m 1.8575465199011576m 0.7014790505000303m" data-normal="0.028285262955769837m 0.9595077414397669m 0.2802585199716155m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Frappe coffee</div>
+      </button><button class="Hotspot" slot="hotspot-6" data-position="1.9485170960558893m 1.2699967644618255m -4.201100863894085m" data-normal="-0.28412089253623934m 0.8278922527332171m -0.4836008026138191m" data-visibility-attribute="visible">
+          <div class="HotspotAnnotation">Kompoloi (worry beads)</div>
+      </button>
+      <div class="progress-bar hide" slot="progress-bar">
+          <div class="update-bar"></div>
+      </div>
+      <button slot="ar-button" id="ar-button">
+          View in your space
+      </button>
+      <div id="ar-prompt">
+          <img src="ar_hand_prompt.png">
+      </div>
+    </model-viewer>  
+    <script src="script.js"></script>
+    <!-- Loads <model-viewer> for browsers: -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.3.1/model-viewer.min.js"></script>
+  </body>
+</html>
